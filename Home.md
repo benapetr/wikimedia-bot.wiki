@@ -26,5 +26,12 @@ You will need a server with any operating system that can run mono, in this exam
     cp ../src/bin/modules_debug/* modules
 ```
 * Update configuration file
+```
+    cd configuration
+    vim wmib.conf
+```
 * Now you can start the bot by running:
- * `mono wmib.exe`
+```
+    cd ~/prod
+    mono wmib.exe
+```
