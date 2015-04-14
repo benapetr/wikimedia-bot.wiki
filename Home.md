@@ -37,7 +37,7 @@ You will need a server with any operating system that can run mono, in this exam
 ```
 
 ## Setting up user accounts
-Create file configuration/admins that contain list of global users in following format:
+Create file `~/configuration/admins` that contain list of global users in following format:
 * Simple format
 ```
 regex of hostname|group
