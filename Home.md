@@ -20,6 +20,7 @@ You will need a server with any operating system that can run mono, in this exam
 
 * Now create a folder for bot, for example ~/prod
 ```
+    mkdir ~/prod
     cd ~/prod
     mkdir modules
     cp -r ../src/scripts ../src/bin/configuration ../src/bin/*dll ../src/bin/*exe .
