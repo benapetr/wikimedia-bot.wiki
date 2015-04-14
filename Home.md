@@ -36,7 +36,7 @@ You will need a server with any operating system that can run mono, in this exam
     mono wmib.exe
 ```
 
-## Setting up a user accounts
+## Setting up user accounts
 Create file configuration/admins that contain list of global users in following format:
 * Simple format
 ```
