@@ -8,23 +8,23 @@ You will need a server with any operating system that can run mono, in this exam
 * Download mono (you can install only few parts, but mono-complete is best as it contains everything needed):
  * `$sudo apt-get install mono-complete git`
 * Create a user account for a bot:
- * `$sudo useradd -m -r wm-bot`
+ * `sudo useradd -m -r wm-bot`
 * Switch to newly created user and get a source code of bot
 
 ```
-    $ sudo su - wm-bot
-    $ git clone http://github.com/benapetr/wikimedia-bot src
-    $ cd src
-    $ make
+    sudo su - wm-bot
+    git clone http://github.com/benapetr/wikimedia-bot src
+    cd src
+    make
 ```
 
 * Now create a folder for bot, for example ~/prod
 ```
-    $ cd ~/prod
-    $ mkdir modules
-    $ cp -r ../src/bin/scripts ../src/bin/configuration ../src/bin/*dll ../src/bin/*exe .
-    $ cp ../src/bin/modules_debug/* modules
+    cd ~/prod
+    mkdir modules
+    cp -r ../src/bin/scripts ../src/bin/configuration ../src/bin/*dll ../src/bin/*exe .
+    cp ../src/bin/modules_debug/* modules
 ```
 * Update configuration file
 * Now you can start the bot by running:
- * `$ mono wmib.exe`
+ * `mono wmib.exe`
