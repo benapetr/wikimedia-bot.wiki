@@ -6,7 +6,7 @@ How to set up the wm-bot
 You will need a server with any operating system that can run mono, in this example we use ubuntu:
 
 * Download mono (you can install only few parts, but mono-complete is best as it contains everything needed):
- * `sudo apt-get install mono-complete git`
+ * `sudo apt-get install mono-complete make git`
 * Create a user account for a bot:
  * `sudo useradd -m -r wm-bot`
 * Switch to newly created user and get a source code of bot
