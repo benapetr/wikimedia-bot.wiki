@@ -47,3 +47,10 @@ For example:
 .*|root
 ```
 Would give everyone root permissions
+
+* Password format
+
+```
+.*|root|password|username
+```
+Create also a login for telnet interface
