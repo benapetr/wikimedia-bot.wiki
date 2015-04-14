@@ -22,7 +22,7 @@ You will need a server with any operating system that can run mono, in this exam
 ```
     cd ~/prod
     mkdir modules
-    cp -r ../src/bin/scripts ../src/bin/configuration ../src/bin/*dll ../src/bin/*exe .
+    cp -r ../src/scripts ../src/bin/configuration ../src/bin/*dll ../src/bin/*exe .
     cp ../src/bin/modules_debug/* modules
 ```
 * Update configuration file
