@@ -26,6 +26,7 @@ You will need a server with any operating system that can run mono, in this exam
     cp -r ../src/scripts ../src/bin/configuration ../src/bin/*dll ../src/bin/*exe .
     cp ../src/bin/modules_debug/* modules
 ```
+* Add yourself as root to the [[admins]] file
 * Update configuration file
 ```
     cd configuration
@@ -36,22 +37,3 @@ You will need a server with any operating system that can run mono, in this exam
     cd ~/prod
     mono wmib.exe
 ```
-
-## Setting up user accounts
-Create file `<bot-home>/configuration/admins` (for example `~/prod/configuration/admins`) that contain list of global users in following format:
-* Simple format
-```
-regex of hostname|group
-```
-For example:
-```
-.*|root
-```
-Would give everyone root permissions
-
-* Password format
-
-```
-.*|root|password|username
-```
-Create also a login for telnet interface
